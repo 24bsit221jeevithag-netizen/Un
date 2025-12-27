@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <!-- META TAGS -->
+    <meta charset="UTF-8">
+    <meta name="description" content="Demo page using INPUT, META, SCRIPT, FORM, APPLET, BGSOUND, MAP">
+    <meta name="keywords" content="HTML, FORM, INPUT, SCRIPT, APPLET, MAP, BGSOUND">
+    <meta name="author" content="Your Name">
+    <title>HTML Elements Demo</title>
+<audio controls>
+<source src="sound.mp3" type="audio/mpeg">
+</audio>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 20px;
+        }
+        h2 {
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>HTML Demo: INPUT, META, SCRIPT, FORM, APPLET, BGSOUND, MAP</h1>
+
+    <!-- FORM + INPUT -->
+    <h2>Form Section</h2>
+    <form id="myForm">
+        <label>Name: </label>
+        <input type="text" id="name" placeholder="Enter your name"><br><br>
+
+        <label>Email: </label>
+        <input type="email" id="email" placeholder="Enter your email"><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+
+    <p id="output"></p>
+
+    <!-- SCRIPT -->
+    <script>
+        document.getElementById("myForm").onsubmit = function(event) {
+            event.preventDefault();
+            let name = document.getElementById("name").value;
+            let email = document.getElementById("email").value;
+            document.getElementById("output").innerHTML =
+                "Submitted Name: " + name + "<br>Email: " + email;
+        };
+    </script>
+
+    <!-- IMAGE MAP -->
+    <h2>Image Map Example</h2>
+    <img src="worldmap.jpg" usemap="#worldmap" width="500" alt="World Map">
+
+    <map name="worldmap">
+        <area shape="rect" coords="50,50,150,150" href="https://en.wikipedia.org/wiki/India" alt="India">
+        <area shape="circle" coords="250,120,50" href="https://en.wikipedia.org/wiki/United_States" alt="USA">
+        <area shape="poly" coords="350,50,420,100,390,150" href="https://en.wikipedia.org/wiki/United_Kingdom" alt="UK">
+    </map>
+
+    <!-- APPLET (Deprecated, no longer supported in modern browsers) -->
+    <h2>Applet Example</h2>
+    <p>Applet tag is deprecated, but included for demonstration.</p>
+
+    <applet code="HelloWorld.class" width="300" height="100">
+        Your browser does not support Java Applets.
+    </applet>
+
+</body>
+</html>
